@@ -32,4 +32,6 @@ They can be categorized into MCUs (Microcontroller uints) and CPUs (Central Proc
 |---------|------------------------|
 | ![image](https://user-images.githubusercontent.com/60224159/195674766-3cb08c34-c51d-400e-98b7-a5c65964e540.png) | ![image](https://user-images.githubusercontent.com/60224159/195673331-103d4f5d-2d06-4fb8-9edb-886fb4dcbeb0.png) | 
 |  | ![image](https://user-images.githubusercontent.com/60224159/195674373-88a241c6-4b7b-4e3b-a8ad-53d8ebc095e9.png) |
+|  | ![image](https://user-images.githubusercontent.com/60224159/195676409-a585b107-6c63-475b-aee5-0ede2840b181.png) |
+
 
