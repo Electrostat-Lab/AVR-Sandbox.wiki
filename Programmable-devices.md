@@ -1,9 +1,9 @@
-## Programmable devices represent the core for operating embedded projects
+## Programmable devices represent the core for operating the embedded projects
 
-They can be categorized into MCUs (Microcontroller uints) and CPUs (Central Processing uints) in general.
+They can be categorized into MCUs (Microcontroller uints) and MPUs (Microprocessing uints) in general.
 
 ### Here is a short comparison of the major differences: 
-| MCU | CPU |
+| MCU | MPU |
 |-------------|-----------|
 | Simple reduced instruction set (RISC) | Extended instruction set | 
 | Cheap | Expensive |
