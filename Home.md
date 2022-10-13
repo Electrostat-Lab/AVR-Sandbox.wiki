@@ -9,3 +9,4 @@
 - [Programmable interfaces/IoT (Software~Hardware co-design)]()
 - [Operating Systems development and tweaking]()
 - [Connections with web world]()
+- [Getting Started with AVR-Sandbox]()
