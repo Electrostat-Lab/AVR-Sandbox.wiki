@@ -9,4 +9,4 @@
 - [Programmable interfaces/IoT (Software~Hardware co-design)]()
 - [Operating Systems development and tweaking]()
 - [Connections with web world]()
-- [Getting Started with AVR-Sandbox]()
+- [Getting Started with AVR-Sandbox](https://github.com/Software-Hardware-Codesign/AVR-Sandbox/wiki/Getting-started-with-the-AVR-Sandbox-Project)
