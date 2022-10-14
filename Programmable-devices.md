@@ -30,6 +30,7 @@ They can be categorized into MCUs (Microcontroller uints) and MPUs (Microprocess
 - Compilers and linkers.
 - Debuggers.
 - ISP Programmers (In-Serial Programmers).
+- IDEs (Integrated development environments), e.g: Arduino IDE, MPLab.X IDE, Eclipse and CLion...
 
 ### Where to study more about the differences to decide your work ? 
 | General | Specific Architectures | 
