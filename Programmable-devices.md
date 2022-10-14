@@ -26,6 +26,17 @@ They can be categorized into MCUs (Microcontroller uints) and MPUs (Microprocess
 - Programmable logic.
 - Mapping the device architectures to software design patterns.
 
+### Popular drivers and protocols: 
+- GPIO (General purpose input/output).
+- USART or RS232 interface (Universal Synchronous/Asynchronous Receiver Transmitter).
+- SPI (Serial Peripheral interface).
+- ADC Protocol (Analog-Digital Converters, uses SPI internally).
+- I2C or TWI (Two wire serial interface).
+- PWM (Pulse width modulation).
+- ISP (In-serial programming interface, uses SPI).
+- File Systems.
+- Server sockets.
+
 ### Tools used:
 - Compilers and linkers.
 - Debuggers.
