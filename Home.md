@@ -2,7 +2,7 @@
 
 ### Table of contents according to the study and work priorities: 
 - [Programmable devices](https://github.com/Software-Hardware-Codesign/AVR-Sandbox/wiki/Programmable-devices)
-- [Embedded engineering programming languages]()
+- [Embedded engineering programming languages](https://github.com/Software-Hardware-Codesign/AVR-Sandbox/wiki/Embedded-Engineering-programming-languages)
 - [Digital Electronics]()
 - [Analog Circuits]()
 - [General Electronics]()
